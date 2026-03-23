@@ -1,0 +1,18 @@
+{
+  "anthropic_api_key": "YOUR_ANTHROPIC_API_KEY",
+  "openai_api_key": "YOUR_OPENAI_API_KEY",
+  "google_credentials_path": "credentials/service_account.json",
+  "drive_inbox_folder_id": "YOUR_GOOGLE_DRIVE_FOLDER_ID",
+  "drive_ready_folder_id": "YOUR_GOOGLE_DRIVE_FOLDER_ID",
+  "drive_processed_folder_id": "YOUR_GOOGLE_DRIVE_FOLDER_ID",
+  "tts_voice": "th-TH-Chirp3-HD-Kore",
+  "tts_speed_factor": 1.2,
+  "email_host": "imap.gmail.com",
+  "email_port": 993,
+  "email_user": "your_email@gmail.com",
+  "email_password": "YOUR_APP_PASSWORD",
+  "email_trigger_subject": "listing",
+  "email_reply_to": "your_email@gmail.com",
+  "max_emails_per_poll": 10,
+  "tts_enabled": false
+}

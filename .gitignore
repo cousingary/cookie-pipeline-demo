@@ -1,0 +1,26 @@
+# Secrets — never commit these
+.env
+config.json
+service_account.json
+credentials/
+token*.json
+
+# Runtime
+venv/
+__pycache__/
+*.pyc
+*.pyo
+logs/
+*.log
+
+# Media output
+videos/
+ready/
+assets/thumbnails/
+*.mp4
+*.mp3
+*.wav
+
+# Archives
+*.zip
+*.tar.gz
